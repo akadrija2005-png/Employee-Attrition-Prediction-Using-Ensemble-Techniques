@@ -29,7 +29,7 @@ Employee-Attrition-Prediction/
 │
 ├── Employee_Attrition_AdaBoost.ipynb            # AdaBoost
 ├── GradientBoosting_Employee_Attrition.ipynb    # Gradient Boosting
-├── DS__ENTHUSIASTS.ipynb                        # Random Forest (group project)
+├── DS__ENTHUSIASTS(RandomForest).ipynb                        # Random Forest (group project)
 ├── XGBoost_Employee_Attrition.ipynb             # XGBoost
 │
 ├── HR_Employee_Attrition.csv                    # Dataset
