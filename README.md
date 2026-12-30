@@ -5,6 +5,12 @@
 
 **Group project component:** the Random Forest notebook, by team **DS Enthusiasts**
 
+(👥 Team :
+🧑‍💻 Arghyadeep Datta
+🧑‍💻 Adrija Kundu
+🧑‍💻 Rahul Chatterjee
+🧑‍💻 Soumen Modak)
+
 ---
 
 ## Problem Description
